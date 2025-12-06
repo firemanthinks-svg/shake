@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0a4dff, #4092ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.log-in {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}
+
+.log-in__title {
+    margin-bottom: 20px;
+}
+
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-top: 5px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid grey;
+    padding: 4px -6px;
+    margin-bottom: 2px;
+}
+
+
+.forgot__pass {
+    display: block;
+    text-align: left;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #eef;
+    text-decoration: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #063a99;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+
+.icon-google,
+.icon-facebook,
+.icon-git-hub {
+    width: 100px;
+    height: 40px;
+    background: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+
+.icon-google {
+    color: #db4437;
+}
+
+.icon-facebook {
+    color: #1877F2;
+}
+
+
+
+
+.password:invalid {
+    border: 1px solid red;
+    color: red;
+    animation-name: shake;
+    animation-duration: 0.3s;
+    animation-timing-function: linear;
+}
+
+.email:invalid {
+    border: 1px solid red;
+    color: red;
+    animation-name: shake;
+    animation-duration: 0.3s;
+    animation-timing-function: linear;
+}
+
+
+@keyframes shake {
+    0% {
+        transform: translateX(-5px);
+    }
+
+    25% {
+        transform: translateX(5px);
+    }
+
+    50% {
+        transform: translateX(-5px);
+    }
+
+    100% {
+        transform: translateX(5px);
+    }
+
+
+
+}

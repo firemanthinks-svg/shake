@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- (fontawesome link) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- (end fontawesome link) -->
+</head>
+
+<body>
+    <div class="container">
+        <div class="log-in">
+            <h2 class="log-in__title">
+                Login
+            </h2>
+            <label for="email">Email</label>
+            <input id="email" type="text" pattern="[a-z A-Z]*" class="email" placeholder="username@gmail.com">
+
+            <label for="password">Password</label>
+            <input id="password" class="password" pattern="[1-9]*" type="text" placeholder="Password">
+            <a href="#" class="forgot__pass">Forgot Password?</a>
+            <button class="btn">Sign in</button>
+            <p class="coninue">Or continue with</p>
+            <div class="icons">
+                <button class="icon-google">
+                    <i class="fa-brands fa-google"></i>
+                </button>
+                <button class="icon-git-hub">
+                    <i class="fa-brands fa-github"></i>
+                </button>
+                <button class="icon-facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </button>
+            </div>
+            <p class="register">Don't have an account yet? <a href="#">Register for free</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
